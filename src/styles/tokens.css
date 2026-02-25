@@ -1,0 +1,114 @@
+/* ========================================
+   KODNEST PREMIUM BUILD SYSTEM
+   Design Tokens
+   ======================================== */
+
+:root {
+  /* ----------------------------------------
+     COLOR SYSTEM
+     Maximum 4 colors across entire system
+     ---------------------------------------- */
+  
+  /* Background: off-white */
+  --color-bg-primary: #F7F6F3;
+  --color-bg-secondary: #FFFFFF;
+  --color-bg-tertiary: #EFEDE8;
+  
+  /* Primary text: near-black */
+  --color-text-primary: #111111;
+  --color-text-secondary: #555555;
+  --color-text-tertiary: #888888;
+  
+  /* Accent: deep red */
+  --color-accent: #8B0000;
+  --color-accent-hover: #6B0000;
+  --color-accent-light: rgba(139, 0, 0, 0.08);
+  
+  /* Success: muted green */
+  --color-success: #4A7C59;
+  --color-success-light: rgba(74, 124, 89, 0.08);
+  
+  /* Warning: muted amber */
+  --color-warning: #B8860B;
+  --color-warning-light: rgba(184, 134, 11, 0.08);
+  
+  /* Borders */
+  --color-border: #E0DDD5;
+  --color-border-light: #EBE8E0;
+  
+  /* ----------------------------------------
+     TYPOGRAPHY
+     ---------------------------------------- */
+  
+  /* Font families */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Font sizes */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 32px;
+  --text-4xl: 40px;
+  
+  /* Line heights */
+  --leading-tight: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+  
+  /* Letter spacing */
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  
+  /* ----------------------------------------
+     SPACING SYSTEM
+     Consistent scale: 8px, 16px, 24px, 40px, 64px
+     ---------------------------------------- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  
+  /* ----------------------------------------
+     LAYOUT
+     ---------------------------------------- */
+  --max-width-text: 720px;
+  --max-width-container: 1400px;
+  --top-bar-height: 64px;
+  --context-header-height: 120px;
+  --proof-footer-height: 80px;
+  
+  /* ----------------------------------------
+     BORDERS & SHADOWS
+     ---------------------------------------- */
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  
+  --border-width: 1px;
+  --border-width-thick: 2px;
+  
+  /* No drop shadows - use borders instead */
+  --shadow-none: none;
+  
+  /* ----------------------------------------
+     TRANSITIONS
+     150-200ms, ease-in-out, no bounce
+     ---------------------------------------- */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 200ms ease-in-out;
+  
+  /* ----------------------------------------
+     Z-INDEX SCALE
+     ---------------------------------------- */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
